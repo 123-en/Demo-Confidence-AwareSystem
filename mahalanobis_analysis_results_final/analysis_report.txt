@@ -1,0 +1,30 @@
+Mahalanobis Distance Analysis Report
+============================================================
+
+Reference distribution: clean feature library
+
+clean: n = 1567
+normal: n = 142
+blur: n = 1567
+Dirty Images: n = 1567
+Non-Concrete OOD Images: n = 1575
+
+Threshold results:
+OOD threshold = 85.0000
+OOD normal_keep_rate = 0.9718
+OOD asphalt_reject_rate = 1.0000
+OOD ROC AUC = 1.0000
+
+Dirty threshold = 33.0000
+Dirty normal_keep_rate = 0.9014
+Dirty isolation_rate = 0.6626
+Dirty ROC AUC = 0.8066
+
+Severity Logic:
+The statistical overlap between OOD images and Dirty images is [65.84, 101.89].
+Images falling into this specific overlapping domain are classified as 'Severely Dirty'.
+
+Blur was not used to derive thresholds and was only included for descriptive comparison.
+Dirty mild samples were removed because they were too close to normal samples for robust second-stage thresholding.
+Smaller Mahalanobis distances indicate closer similarity to the clean training domain.
+Larger Mahalanobis distances indicate stronger deviation from the clean training domain.

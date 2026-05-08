@@ -1,0 +1,37 @@
+{
+    "ood_threshold": {
+        "recommended_threshold": 85.0,
+        "selection_note": "Manually set to 85.0 to encompass the tail of Dirty Images.",
+        "selected_source": "normal_quantile",
+        "selected_quantile": 97.5,
+        "normal_keep_rate": 0.971830985915493,
+        "asphalt_reject_rate": 1.0,
+        "balanced_score": 0.9859154929577465,
+        "roc_auc_normal_vs_asphalt": 1.0,
+        "roc_youden_threshold": 65.84156036376953
+    },
+    "dirty_threshold": {
+        "recommended_threshold": 33.0,
+        "selection_note": "Automatically rounded to integer (33.0) from original value (33.2964).",
+        "selected_source": "roc_youden",
+        "selected_quantile": null,
+        "normal_keep_rate": 0.9014084507042254,
+        "dirty_isolation_rate": 0.6625964010282777,
+        "balanced_score": 0.7820024258662515,
+        "roc_auc_normal_vs_dirty_within_ood": 0.8065597957927515,
+        "roc_youden_threshold_capped_by_ood": 33.296417236328125,
+        "normal_retained_n": 142,
+        "dirty_retained_n": 1556
+    },
+    "severely_dirty_domain": {
+        "start": 65.84156036376953,
+        "end": 101.88607025146484,
+        "description": "The true statistical overlap where OOD minimum intersects with Dirty Images maximum."
+    },
+    "notes": {
+        "blur_used_for_thresholding": false,
+        "blur_usage": "descriptive analysis only",
+        "dirty_mild_removed": true,
+        "dirty_mild_reason": "too close to normal, removed from formal second-stage thresholding"
+    }
+}
