@@ -1,4 +1,5 @@
-CE5001 research project HuangLixuan
+CE5001 research project HuangLixuan  
+
 UA V-based concrete crack detection is essential for structural health monitoring. Standard
 deep learning detectors struggle in complex engineering environments. They fail against
 out-of-distribution (OOD) backgrounds, surface contaminants, and motion blur. This study
